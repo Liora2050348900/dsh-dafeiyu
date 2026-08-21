@@ -1,0 +1,8 @@
+# dsh-dafeiyu bundle patch：把「大肥鱼桌宠」插件行插入 web profile 插件栈。
+# 由 package.json 的 dsh.bundle.patch 声明；安装方式：
+#   dsh plugin --profile web add <dsh-dafeiyu 目录或包>
+# 服务端半区（exports "."）运行在宿主进程（启动/停止路由、任务读写、agent 工具），
+# 浏览器半区（exports "./client"，经 /plugins/<id>/client.js 提供）在 web GUI 加载。
+- insert:
+    - id: dafeiyu
+      name: 'dsh-dafeiyu'

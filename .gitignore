@@ -1,0 +1,6 @@
+﻿node_modules/
+local.json
+.claude/
+*.log
+
+pnpm-lock.yaml
